@@ -1,0 +1,31 @@
+.overview-section{
+    margin-top:40px;
+}
+
+.overview-section h2{
+    margin-bottom:20px;
+    color:#1e293b;
+}
+
+.overview-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.overview-card{
+    background:#fff;
+    padding:24px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+.overview-card h3{
+    color:#2563eb;
+    margin-bottom:10px;
+    font-size:30px;
+}
+
+.overview-card p{
+    color:#64748b;
+}

@@ -1,0 +1,57 @@
+.share-referral{
+
+    margin-top:40px;
+}
+
+.share-referral h2{
+
+    margin-bottom:20px;
+}
+
+.share-card{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:12px;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+.share-group{
+
+    margin-bottom:20px;
+}
+
+.share-group label{
+
+    display:block;
+
+    margin-bottom:10px;
+
+    color:#555;
+}
+
+.copy-box{
+
+    display:flex;
+
+    gap:10px;
+}
+
+.copy-box input{
+
+    flex:1;
+
+    padding:12px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+}
+
+.copy-box button{
+
+    width:100px;
+}

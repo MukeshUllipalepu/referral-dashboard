@@ -1,0 +1,36 @@
+.service-summary {
+  margin-top: 40px;
+}
+
+.service-summary h2 {
+  margin-bottom: 20px;
+  font-size: 30px;
+  color: #1e293b;
+}
+
+.summary-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.summary-item {
+  text-align: center;
+}
+
+.summary-item p {
+  color: #64748b;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.summary-item h3 {
+  color: #2563eb;
+  font-size: 24px;
+}

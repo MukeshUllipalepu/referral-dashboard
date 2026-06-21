@@ -1,0 +1,100 @@
+.referral-table-section {
+  margin-top: 50px;
+}
+
+.referral-table-section h2 {
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+.table-controls {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  gap: 20px;
+}
+
+.table-controls input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+}
+
+.table-controls select {
+  width: 200px;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+}
+
+.referral-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,.08);
+}
+
+.referral-table thead {
+  background: #2563eb;
+  color: white;
+}
+
+.referral-table th,
+.referral-table td {
+  padding: 16px;
+  text-align: left;
+}
+
+.referral-table tbody tr {
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+.referral-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.empty-state {
+  padding: 40px;
+  background: white;
+  text-align: center;
+  border-radius: 12px;
+  color: #64748b;
+}
+
+.pagination-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.pagination {
+  display: flex;
+  gap: 8px;
+}
+
+.pagination button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #e2e8f0;
+  cursor: pointer;
+}
+
+.pagination button:hover:not(:disabled) {
+  background: #cbd5e1;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.active-page {
+  background: #2563eb !important;
+  color: white;
+}
