@@ -1,16 +1,122 @@
-# React + Vite
+# 🚀 Referral Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Referral Dashboard built with React.js and Vite that allows users to securely log in, manage referrals, view earnings, search, sort, paginate referral records, and view referral details.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📌 Features
 
-## React Compiler
+- 🔐 JWT Authentication
+- 🛡 Protected Routes
+- 📊 Dashboard Overview
+- 📈 Service Summary
+- 🔗 Share Referral Link & Code
+- 🔍 Search Referrals
+- ↕ Sort Referrals by Date
+- 📄 Client-side Pagination
+- 👤 Referral Details Page
+- 🚪 Logout
+- ❌ 404 Not Found Page
+- 📱 Responsive Design
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- React Router DOM
+- Axios
+- Vite
+- JavaScript (ES6)
+- CSS3
+- js-cookie
+
+---
+
+## 📂 Folder Structure
+
+```
+src
+│
+├── components
+│   ├── Navbar
+│   ├── Overview
+│   ├── ServiceSummary
+│   ├── ShareReferral
+│   ├── ReferralTable
+│   ├── Footer
+│   └── ProtectedRoute
+│
+├── pages
+│   ├── Login
+│   ├── Dashboard
+│   ├── ReferralDetails
+│   └── NotFound
+│
+├── services
+│   └── api.js
+│
+├── App.jsx
+└── main.jsx
+```
+
+---
+
+## ⚙ Installation
+
+Clone the repository
+
+```bash
+git clone <YOUR_GITHUB_REPOSITORY_URL>
+```
+
+Go to project folder
+
+```bash
+cd referral-dashboard
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Start development server
+
+```bash
+npm run dev
+```
+
+---
+
+## 🔑 Login Credentials
+
+```
+Email:
+admin@example.com
+
+Password:
+admin123
+```
+
+---
+
+## 📷 Screens
+
+- Login Page
+- Dashboard
+- Referral Details
+- 404 Page
+
+---
+
+## 🌐 Live Demo
+
+https://your-vercel-link.vercel.app
+
+---
+
+## 👨‍💻 Author
+
+Mukesh Sai
